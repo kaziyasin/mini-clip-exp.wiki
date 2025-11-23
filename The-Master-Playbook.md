@@ -1,10 +1,8 @@
-# ⚡ THE ONE-YEAR PLAN (Optimized for Maximum Signal)
-
----
+# ⚡ THE MASTER PLAYBOOK 
+## 🎯 *Goal: Become research-grade in ML fundamentals + start multimodal work*
 
 # 🟦 **Quarter 1 (Months 1–3)**
 
-## 🎯 *Goal: Become research-grade in ML fundamentals + start multimodal work*
 
 ### **1. MASTER FOUNDATIONAL ML (FAST, HIGH IMPACT)**
 
