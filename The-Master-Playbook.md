@@ -141,7 +141,6 @@ Contribute small but meaningful PRs:
 * Examples
 * Simple improvements
 
-This is a *huge hiring signal*.
 
 ### **2. FINAL BIG PROJECT**
 
@@ -149,7 +148,7 @@ Build one standout, portfolio-ready system:
 
 Examples:
 
-* **Bangla–English CLIP** (super unique, very hireable)
+* **Bangla–English CLIP** (super unique)
 * **Audio–Image–Text model**
 * **Mini reproduction of SIGLIP or Florence-2**
 * **A new benchmark for multimodal evaluation**
